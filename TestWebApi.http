@@ -1,0 +1,39 @@
+@TestWebApi_HostAddress = http://localhost:5169
+
+GET {{TestWebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+
+GET {{TestWebApi_HostAddress}}/api/students
+Accept: application/json
+
+###
+
+POST {{TestWebApi_HostAddress}}/api/students
+Content-Type: application/json
+Accept: application/json
+{
+   "FirstName": "Abdoul Djalilou",
+   "lastName": "ALI"
+}
+
+###
+
+GET {{TestWebApi_HostAddress}}/api/students/1
+Accept: application/json
+###
+
+PUT {{TestWebApi_HostAddress}}/api/students/1
+Content-Type: application/json
+Accept: application/json
+{
+  "Id": "1",
+  "FirstName": "Jane",
+  "LastName": "Doe"
+}
+
+###
+DELETE {{TestWebApi_HostAddress}}/api/students/1
+Accept: application/json
